@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "titulo": "O lugar onde a festa come\u00e7a",
+    "subtitulo": "Decora\u00e7\u00e3o completa \u2022 Bal\u00f5es \u2022 Lembrancinhas",
+    "badges": [
+      "Exclusivo Pegue & Monte",
+      "Todos os tamanhos",
+      "Atendimento humanizado"
+    ]
+  },
+  "info": {
+    "endereco": "Seu endere\u00e7o aqui",
+    "horario": "08:00 \u00e0s 12:00",
+    "segmentos": "Decora\u00e7\u00e3o \u00b7 Eventos"
+  },
+  "secoes": [
+    {
+      "titulo": "Mini Festa Meninas",
+      "kits": [
+        {
+          "nome": "Kit 1",
+          "descricao": "Descri\u00e7\u00e3o do kit",
+          "imagem": "https://via.placeholder.com/200"
+        }
+      ]
+    }
+  ]
+}

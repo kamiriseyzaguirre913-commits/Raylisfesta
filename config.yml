@@ -1,0 +1,46 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site"
+    label: "Conteúdo do Site"
+    files:
+      - file: "content/home.json"
+        label: "Página Principal"
+        name: "home"
+        fields:
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Subtítulo", name: "subtitulo", widget: "text" }
+              - label: "Badges"
+                name: "badges"
+                widget: "list"
+                field: { label: "Badge", name: "badge", widget: "string" }
+
+          - label: "Informações"
+            name: "info"
+            widget: "object"
+            fields:
+              - { label: "Endereço", name: "endereco", widget: "string" }
+              - { label: "Horário", name: "horario", widget: "string" }
+              - { label: "Segmentos", name: "segmentos", widget: "string" }
+
+          - label: "Seções"
+            name: "secoes"
+            widget: "list"
+            fields:
+              - { label: "Título da Seção", name: "titulo", widget: "string" }
+              - label: "Kits"
+                name: "kits"
+                widget: "list"
+                fields:
+                  - { label: "Nome", name: "nome", widget: "string" }
+                  - { label: "Descrição", name: "descricao", widget: "text" }
+                  - { label: "Imagem", name: "imagem", widget: "image" }
